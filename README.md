@@ -1,6 +1,6 @@
 ### Hi, I'm Unax 👋
 
-Software developer and tester from the **Basque Country** 🇪🇸. I build and test tools that help European law enforcement fight cybercrime, and I spend most of my time on **AI engineering**: agentic workflows, LLMs running on-premises, RAG systems, and figuring out how to measure whether they actually work.
+Software developer and tester from the **Basque Country** . I build and test tools that help European law enforcement fight cybercrime, and I spend most of my time on **AI engineering**: agentic workflows, LLMs running on-premises, RAG systems, and figuring out how to measure whether they actually work.
 
 - 🛡️ **Software Developer & Tester at EACTDA** (European Anti-Cybercrime Technology Development Association), a non-profit that delivers the *Tools4LEAs* tools to EU and Schengen Area public security agencies in partnership with Europol, at no licence cost.
 - 🛠️ I don't just test the tools, I also develop them: from backend services and web interfaces to installation and deployment, plus AI engineering and mentoring junior developers.
